@@ -1,0 +1,17 @@
+api_version = "2026-01"
+
+[[extensions]]
+name = "cart"
+handle = "cart"
+uid = "67bb9686-dcaf-1977-b54e-c46889e0b29897d24df5"
+type = "function"
+description = "Adds assembly cost from product metafield custom.testetst to cart line price"
+
+  [[extensions.targeting]]
+  target = "cart.transform.run"
+  input_query = "src/cart_transform_run.graphql"
+  export = "run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"

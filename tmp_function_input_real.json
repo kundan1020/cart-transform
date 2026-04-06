@@ -1,0 +1,23 @@
+{
+  "cart": {
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/7cb3c10c-cc1a-42cd-a0b8-2a32bc3541f2",
+        "cost": {
+          "amountPerQuantity": {
+            "amount": "1000.0",
+            "currencyCode": "INR"
+          }
+        },
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "product": {
+            "assemblyCost": {
+              "value": "10.0"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

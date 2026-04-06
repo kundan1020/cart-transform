@@ -1,0 +1,25 @@
+query Input {
+  cart {
+    lines {
+      id
+      cost {
+        amountPerQuantity {
+          amount
+        }
+      }
+      selectedIds: attribute(key: "_selected_ids") {
+        value
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          product {
+            optionPrices: metafield(namespace: "app_assembly_service", key: "cost") {
+              jsonValue
+            }
+          }
+        }
+      }
+    }
+  }
+}
